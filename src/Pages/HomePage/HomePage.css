@@ -1,0 +1,129 @@
+.homeintro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.homeintro__content {
+
+    height: 800px;
+    max-width:1920px;
+    background: url('../../assets/images/intro-fon.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.homeintro__title-name {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 130px;
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    background: linear-gradient(290deg, #fff 50.02%, rgba(255, 255, 255, 0) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.homeintro__title-surname {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 130px;
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    background: linear-gradient(310deg, #fff 60.02%, rgba(255, 255, 255, 0) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.homeintro__title-profession {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    background: white;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.homeP__main {
+    padding-bottom: 80px;
+}
+
+.aboutMe__content {
+    width: 560px;
+    height: 300px;
+    margin-bottom: 60px;
+    margin-top: 60px;
+}
+
+
+.aboutMe__title {
+    margin-bottom: 20px;
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 32px;
+}
+
+
+.aboutMe__description {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.mySkills__content {
+    width: 560px;
+    height: 100px;
+    margin-bottom: 100px;
+}
+
+.mySkills__title {
+    margin-bottom: 20px;
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.mySkills__description {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    display: flex;
+    gap: 38px;
+    word-spacing: 20px;
+
+}
+
+.projectCards__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.HomePage__nextPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 21px 62px;
+    background: #d9d9d9;
+    gap: 10px;
+    width: 240px;
+    height: 60px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}

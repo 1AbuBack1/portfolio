@@ -1,0 +1,120 @@
+@media (max-width:1200px) {
+
+    .homeintro__content {
+        height: 650px;
+    }
+
+    .homeintro__title-name {
+        font-size: 100px;
+    }
+
+    .homeintro__title-surname {
+        font-size: 100px;
+    }
+
+    .homeintro__title-profession {
+        font-size: 25px;
+    }
+}
+
+@media (max-width:992px) {
+    .homeintro__content {
+        height: 400px;
+    }
+
+    .homeintro__title-name {
+        font-size: 60px;
+    }
+
+    .homeintro__title-surname {
+        font-size: 60px;
+    }
+
+    .homeintro__title-profession {
+        font-size: 20px;
+    }
+
+    .aboutMe__title {
+        margin-bottom: 10px;
+        font-size: 27px;
+    }
+
+    .aboutMe__description {
+        font-size: 18px;
+    }
+
+    .aboutMe__content {
+        height: 200px;
+        margin-top: 60px;
+    }
+
+    .mySkills__title {
+        margin-bottom: 10px;
+        font-size: 27px;
+    }
+
+    .mySkills__description {
+        font-size: 18px;
+        gap: 38px;
+        word-spacing: 20px;
+    }
+
+    .mySkills__content {
+        margin-bottom: 50px;
+    }
+
+}
+
+@media (max-width:800px) {}
+
+@media (max-width:768px) {
+
+    .homeintro__title-name {
+        font-size: 55px;
+    }
+
+    .homeintro__title-surname {
+        font-size: 55px;
+    }
+
+    .homeintro__title-profession {
+        font-size: 17px;
+
+    }
+
+    .aboutMe__content {
+        height: 150px;
+        margin-top: 60px;
+        padding: 0 40px;
+    }
+
+
+    .aboutMe__title {
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+
+    .aboutMe__description {
+        font-size: 17px;
+    }
+
+    .mySkills__title {
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+
+    .mySkills__description {
+        font-size: 17px;
+        gap: 38px;
+        word-spacing: 20px;
+    }
+
+    .mySkills__content {
+        height: 60px;
+        margin-bottom: 30px;
+        padding: 0 40px;
+
+    }
+}
+
+@media (max-width:576px) {}

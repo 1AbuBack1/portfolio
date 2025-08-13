@@ -1,0 +1,71 @@
+.projectintro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.projectP__main {
+    padding-bottom: 80px;
+}
+
+.projectintro__content {
+    height: 800px;
+    max-width: 1920px;
+    background: url('../../assets/images/intro-fon2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projectintro__title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 130px;
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    background: linear-gradient(0deg, #fff 40.02%, rgba(255, 255, 255, 0) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.projectintro__title-text {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    background: white;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.projectCards__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    flex-wrap: wrap;
+}
+
+.AboutPage__nextPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 21px 62px;
+    background: #d9d9d9;
+    gap: 10px;
+    width: 240px;
+    height: 60px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}

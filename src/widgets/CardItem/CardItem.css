@@ -1,0 +1,88 @@
+.cardItem {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.cardItem::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.71) 51.04%, rgba(7, 15, 25, 0.8) 100%);
+    z-index: 1;
+}
+
+.cardItem__img {
+    transition: 0.5s;
+}
+
+.cardItem:hover img {
+    transform: scale(1.1);
+
+}
+
+.cardItem__img {
+    width: 360px;
+    height: 460px;
+    border-radius: 15px;
+}
+
+.cardItem__content {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 360px;
+    height: 460px;
+    color: white;
+    border-radius: 15px;
+    z-index: 5;
+}
+
+
+.cardItem__title {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.cardItem__title span {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.cardItem__btn {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 40px;
+    padding: 35px;
+}
+
+.cardItem__btn button{
+    padding: 15px;
+    color: #000;
+    font-weight: 700;
+    border-radius: 30em;
+    cursor: pointer;
+    box-shadow: 2px 2px 3px #c5c5c5, 0 0 12px #ffffff;
+    transition: .5s;
+}
+
+.cardItem__btn button a{
+    color: #000;
+    font-family: var(--font-family);
+}
+
+.cardItem__btn button:hover {
+    transform: scale(0.95);
+
+}

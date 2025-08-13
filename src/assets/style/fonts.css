@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Bold.ttf');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'League Gothic';
+    src: url('../fonts/LeagueGothic-Regular.ttf');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'League Spartan';
+    src: url('../fonts/LeagueSpartan-Bold.ttf');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'League Spartan';
+    src: url('../fonts/LeagueSpartan-Medium.ttf');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'League Spartan';
+    src: url('../fonts/LeagueSpartan-Regular.ttf');
+    font-weight: 400;
+}
+

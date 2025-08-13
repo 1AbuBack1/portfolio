@@ -1,0 +1,184 @@
+.aboutintro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.aboutintro__content{
+    height: 800px;
+    max-width: 1920px;
+    background: url('../../assets/images/intro-fon3.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutintro__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.aboutintro__title-name {
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 150px;
+    line-height: 120%;
+    letter-spacing: 0.02em;
+    text-align: center;
+    background: linear-gradient(180deg, #fff 54.69%, rgba(2, 4, 3, 0) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.aboutintro__title-text {
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 30px;
+    color: #fff;
+}
+
+.title__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title__name {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-bottom: 130px;
+}
+
+.title__name span {
+    font-weight: 400;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: -10px;
+}
+
+.title__name p {
+    font-weight: 400;
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: -10px;
+    margin-top: 20px;
+}
+
+.description__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.description__content img {
+    width: 350px;
+    height: 550px;
+    border-radius: 5%;
+    box-shadow: 0 0 20px rgba(255, 169, 88, 0.5);
+    transition: .3s;
+}
+
+.description__content img:hover {
+    box-shadow: 0 0 35px rgba(218, 113, 14, 0.61);
+}
+
+.aboutMe__FullDescr {
+    width: 600px;
+    height: 400px;
+
+}
+
+.aboutMe__FullDescr h3 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 35px;
+    margin-top: -35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.aboutMe__FullDescr span {
+
+    letter-spacing: 0.03em;
+    word-spacing: 0.5em;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 22px;
+    text-align: center;
+}
+
+.footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top:1px white solid ;
+    background:  black;
+}
+
+.socials__content ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.socials__content ul li:nth-of-type(1) {
+    border-radius: 12px;
+    padding: 8px;
+    width: 48px;
+    height: 48px;
+    backdrop-filter: blur(20px);
+    box-shadow: 8px 4px 16px 0 rgba(0, 0, 0, 0.08),
+        inset 2px 4px 10px 3px rgba(0, 176, 252, 0.32);
+    background: linear-gradient(135deg, rgba(248, 251, 255, 0.04) 0%, rgba(255, 255, 255, 0.04) 100%);
+    transition: .5s;
+}
+
+.socials__content ul li:nth-of-type(1):hover {
+    box-shadow: 8px 4px 16px 0 rgba(0, 0, 0, 0.08),
+        inset 2px 2px 20px 0 rgba(0, 176, 252, 0.692);
+}
+
+.socials__content ul li:nth-of-type(2) {
+    border-radius: 12px;
+    padding: 8px;
+    width: 48px;
+    height: 48px;
+    backdrop-filter: blur(20px);
+    box-shadow: 8px 4px 16px 0 rgba(0, 0, 0, 0.08),
+        inset 2px 4px 15px 3px rgba(211, 240, 253, 0.32);
+    background: linear-gradient(135deg, rgba(248, 251, 255, 0.04) 0%, rgba(255, 255, 255, 0.04) 100%);
+    transition: .5s;
+}
+
+.socials__content ul li:nth-of-type(2):hover {
+    box-shadow: 8px 4px 16px 0 rgba(0, 0, 0, 0.08),
+        inset 2px 2px 20px 0 rgba(231, 244, 250, 0.705);
+}
+
+.socials__content ul li:nth-of-type(3) {
+    border-radius: 12px;
+    padding: 8px;
+    width: 48px;
+    height: 48px;
+    backdrop-filter: blur(20px);
+    box-shadow: 2px 4px 16px 3px rgba(0, 0, 0, 0.08), inset 0 0 8px 0 rgba(228, 26, 8, 0.856);
+    background: linear-gradient(135deg, rgba(248, 251, 255, 0.04) 0%, rgba(255, 255, 255, 0.04) 100%);
+    transition: .5s;
+}
+
+.socials__content ul li:nth-of-type(3):hover {
+    box-shadow: 2px 4px 16px 3px rgba(0, 0, 0, 0.08), inset 2px 2px 20px 0 rgba(228, 26, 8, 0.856);
+}
